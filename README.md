@@ -2,7 +2,7 @@
 
 For years I've run CNC laser and plasma cutters, turning drawings into steel parts where a millimetre out means scrap. Now I'm taking that same mindset into software.
 
-I'm a Year 2 **Diploma in Software Development** student at Yoobee in Tauranga, New Zealand. I like building things for real people, including an accessible marketplace for older New Zealanders, an activity-matching tool for disability support, and the software side of my own 3D printing business.
+I've just finished my **Diploma in Software Development** at Yoobee in Tauranga, New Zealand. I like building things for real people, including an accessible marketplace for older New Zealanders, an activity-matching tool for disability support, and the software side of my own 3D printing business.
 
 ## 🔧 What the shop floor taught me (and how I use it in code)
 
@@ -15,6 +15,11 @@ I'm a Year 2 **Diploma in Software Development** student at Yoobee in Tauranga, 
 
 Junior developer, cloud or IT support roles. I'm especially interested in teams building software for manufacturing, operations or underserved communities, where it helps to know how things work on the floor.
 
+## 🎓 Education
+
+- **Diploma in Software Development** · Yoobee Colleges, Tauranga · completed November 2026
+- **Certificate in Information Technology** · Yoobee Colleges, Tauranga · completed December 2024
+
 ## 🚀 Featured projects
 
 | Project | What it is | Built with |
@@ -25,11 +30,19 @@ Junior developer, cloud or IT support roles. I'm especially interested in teams 
 | **[Spellbound Adventures](https://github.com/Owshuhnee/spellbound-adventures)** | A low-stimulation educational fantasy RPG for kids on car trips, using voice, drawing and story-based interaction. | In design |
 | **[Sysadmin & Networking Labs](https://github.com/Owshuhnee/sysadmin-and-networking-labs)** | Hands-on Linux system administration and networking labs, with documentation and config files. | Linux, networking |
 
-## 🛠️ Currently
+## 🛠️ Currently building
 
-- 🧱 **Building OAT Studios in public** at [oatstudios.co.nz](https://oatstudios.co.nz), the home of my 3D printing hobby-turned-business. Next up: inventory and order tracking, pricing, and a parametric keychain designer.
-- ☁️ **Studying AWS** through AWS Academy as part of my diploma.
-- 🖨️ **Designing 3D-printed products** in Autodesk Fusion.
+- 🧱 **OAT Studios, in public** at [oatstudios.co.nz](https://oatstudios.co.nz), the home of my 3D printing hobby-turned-business. I'm hand-coding this one, with a little every day and AI as a tutor only, so the fundamentals stick. Next up: inventory and order tracking, pricing, and a parametric keychain designer.
+- 🖨️ **3D-printed products**, designed in Autodesk Fusion.
+
+## 📚 Learning
+
+**Now**
+- ☁️ **AWS Certified Cloud Practitioner.** I'm studying for the exam, building on the AWS deployment work from my diploma.
+- 🤖 **Anthropic's Claude courses**, learning how to build with large language models.
+
+**Next**
+- 🧠 **An AI-assisted project**, built with agentic tools and possibly RAG (retrieval-augmented generation), once the AWS certification is done.
 
 ## 🧰 Tech I work with
 
