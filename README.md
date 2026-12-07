@@ -25,6 +25,7 @@ Junior developer, cloud or IT support roles. I'm especially interested in teams 
 | Project | What it is | Built with |
 |---|---|---|
 | **[Nīkau](https://github.com/rosshunterdev/nikau)** | AI-assisted activity matching for disability support. It ranks community activities for each client and explains why each one was picked. Team project, Scrum, code-reviewed PRs. | Python, FastAPI, separately deployed services |
+| **[OnewheroBay VMS](https://github.com/Owshuhnee/OnewheroBay-VMS)** | A visitor management system for Onewhero Bay Heritage Park: visitor registration, event booking and an admin analytics dashboard. Team project; I was Scrum Master and QA. Deployed to Azure App Service with GitHub Actions. | C#, ASP.NET Core MVC, Entity Framework Core, PostgreSQL, Azure |
 | **[Student Task Manager](https://github.com/Owshuhnee/student-task-manager)** | A Kanban task manager for students that asks for a reflection when a task goes incomplete. Deployed to AWS behind CloudFront, with monitoring alarms. | React, TypeScript, Flask, PostgreSQL, AWS |
 | **[ELDR](https://github.com/Owshuhnee/ELDR)** | An accessible online marketplace designed for elderly users and their caregivers in New Zealand. Team project. | TypeScript |
 | **[Spellbound Adventures](https://github.com/Owshuhnee/spellbound-adventures)** | A low-stimulation educational fantasy RPG for kids on car trips, using voice, drawing and story-based interaction. | In design |
@@ -47,7 +48,7 @@ Junior developer, cloud or IT support roles. I'm especially interested in teams 
 ## 🧰 Tech I work with
 
 - **Languages:** Python · TypeScript / JavaScript · C# · C++ · SQL · HTML / CSS
-- **Frameworks:** React · Flask · FastAPI · ASP.NET
+- **Frameworks:** React · Flask · FastAPI · ASP.NET Core MVC · Entity Framework Core
 - **Data & cloud:** PostgreSQL · AWS (RDS, Elastic Beanstalk, S3, CloudFront, CloudWatch)
 - **Tools:** Git & GitHub · Linux · Postman · Figma · Autodesk Fusion
 
